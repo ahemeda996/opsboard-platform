@@ -11,6 +11,8 @@ plan:
 
 up:
 >$(TF) apply
+>aws eks update-kubeconfig --name opsboard --region us-east-1
+>kubectl get nodes
 
 down:
 >$(TF) destroy
